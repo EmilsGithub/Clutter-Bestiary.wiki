@@ -4,8 +4,6 @@
 
 ## 🦌 Mobs:
 ### 🌍 Overworld
-
-
 <details>
 <summary>Beavers</summary>
 
