@@ -195,6 +195,71 @@
 
 </details>
 
+<details>
+<summary>River Turtles</summary>
+
+## River Turtles
+
+* Behavior: Passive
+* Bred With: Apples
+* Other:
+    * Comes in two variants.
+    * Will occasionally harvest kelp.
+    * Bucketable.
+    * Will bask in the sun occasionally.
+
+![River Turtle](https://github.com/user-attachments/assets/6eee0d6a-fcaa-441f-af1b-3352237e9d81)
+
+</details>
+
+<details>
+<summary>Coatis</summary>
+
+## Coatis
+
+* Behavior: Passive
+* Bred With: Glistering Melon Slices
+* Tamed With: Special taming, see below.
+* Other:
+    * Comes in three variants.
+    * Will pick up dropped items when wild.
+
+* Taming:
+    * Will have to be fed Honey from Honey Bottles three **Minecraft days** in a row.
+    * Once this has been done, the Coati will start walking towards it's burrow.
+    * Once it arrives at it's burrow, it will start to dig up whatever items it has foraged, as well as a baby Coati.
+    * The Baby Coati can be tamed with Honey Bottles.
+* Once Tamed:
+    * Can be told to sit with a normal interaction.
+    * Can be equipped with a chest.
+
+![Coati](https://github.com/user-attachments/assets/5938bb59-e039-44e8-adac-3d1e3532677e)
+
+</details>
+
+<details>
+<summary>Red Pandas</summary>
+
+## Red Pandas
+
+* Behavior: Passive
+* Bred With: Bamboo
+* Tamed With: Special taming, see below.
+* Other:
+    * Comes in three variants.
+    * Will sleep occasionally.
+    * Will try to intimidate each other occasionally.
+* Taming:
+    * Once interacted with, with an empty hand, the Red Panda will request a specific item.
+    * Give the Red Panda the item it's craving, three times in a row and it will be tamed.
+* Once Tamed:
+    * Can be told to sit with a normal interaction.
+    * If sneaking while interacting, the Red Panda will stay in the area where you issued the command.
+
+![Red Panda](https://github.com/user-attachments/assets/2a3a6cbc-d251-4320-9776-39575431a966)
+
+</details>
+
 ### 🔥 Nether
 <details>
 <summary>Butterflies</summary>
