@@ -1,4 +1,4 @@
-# Clutter: Bestiary (Latest Update 22-Dec-2025)
+# Clutter: Bestiary (Latest Update 01-Oct-2026)
 
 **Clutter: Bestiary** is a mod that adds **<u>more than 20 new creatures</u>** to the game. These creatures fall into three categories: real-world animals like Beavers, Capybaras, Emperor Penguins, and Jellyfish; mythical or magical beasts such as Mossblooms and Potion Wasps; and whimsical fantasy critters like Booplets and Echofins.
 
@@ -260,6 +260,91 @@
 
 </details>
 
+<details>
+<summary>Stoats</summary>
+
+## Stoats
+
+* Behavior: Peaceful
+* Bred With: Raw Rabbit or Raw Chicken
+* Tamed With: Eggs
+* Other:
+    * Comes in two variants: Summer and Winter.
+    * Will follow their owner when tamed.
+    * Can be told to sit with a normal interaction.
+    * Will sleep at night when sitting.
+
+</details>
+
+<details>
+<summary>Crocodiles</summary>
+
+## Crocodiles
+
+* Behavior: Neutral
+* Bred With: Meat (Once Tamed)
+* Tamed With: Special taming, see below.
+* Other:
+    * Will hunt chickens.
+    * Will bask on land occasionally.
+    * Will lay one to three eggs when bred.
+* Taming:
+    * Fire an Arrowfish from a crossbow into the ground nearby.
+    * Once the Crocodile approaches and becomes distracted, feed it another Arrowfish for a chance to tame it.
+* Once Tamed:
+    * Will attack mobs their owner attacks.
+    * Can be told to stay with a normal interaction.
+    * Can be healed with meat.
+    * Will follow their owner's boat, increasing its speed.
+
+</details>
+
+<details>
+<summary>Arrowfish</summary>
+
+## Arrowfish
+
+* Behavior: Peaceful
+* Bred With: N/A
+* Other:
+    * Will flee from nearby players.
+    * Bucketable.
+    * The Arrowfish item can be fired from a crossbow, knocking entities back without dealing damage.
+    * Fired Arrowfish can distract wild Crocodiles, allowing them to be tamed.
+
+</details>
+
+<details>
+<summary>Woodpeckers</summary>
+
+## Woodpeckers
+
+* Behavior: Peaceful
+* Bred With: Seeds
+* Other:
+    * Will fly around and occasionally perch on leaves.
+    * Will attach to upright logs and peck them.
+    * Successfully hitting a pecking Woodpecker with a projectile has a chance to spawn a Butterfly Larva.
+    * Natural spawning is disabled by default and can be enabled in the config.
+
+</details>
+
+<details>
+<summary>Butterfly Larvae</summary>
+
+## Butterfly Larvae
+
+* Behavior: Peaceful
+* Bred With: N/A
+* Other:
+    * Appears when Butterflies are bred.
+    * Inherits a Butterfly variant from one of its parents.
+    * Will wander near where it was born.
+    * After one Minecraft day, will seek a nearby trunk to climb and form a cocoon, which can hatch into a Butterfly.
+    * Nether variants can also be produced by breeding Nether Butterflies.
+
+</details>
+
 ### 🔥 Nether
 <details>
 <summary>Butterflies</summary>
@@ -356,6 +441,20 @@
 
 ![chorus_echofin](https://github.com/user-attachments/assets/699e9816-7ac5-478a-a48c-a5c432d24b78)
 ![levitating_echofin](https://github.com/user-attachments/assets/d95aaacf-0a7a-436b-82d0-643526fc0af1)
+
+</details>
+
+<details>
+<summary>Chorus Beetles</summary>
+
+## Chorus Beetles
+
+* Behavior: Peaceful
+* Bred With: Chorus Flowers
+* Other:
+    * Will fly around occasionally.
+    * Feed an adult Chorus Beetle Chorus Fruit to request a flower delivery.
+    * Will fly to a nearby Chorus Flower, harvest it, and bring it back to you.
 
 </details>
 
