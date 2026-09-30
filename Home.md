@@ -41,6 +41,7 @@
 * Bred With: Sugar
 * Other: 
     * Comes in sixteen overworld variants.
+    * Will produce Butterfly Larvae when bred, which eventually form cocoons.
     * When hatched from cocoons, there is a chance they drop Butterfly Elytra Smithing Template Shards, which can be used to create Butterfly Elytra Smithing Templates, which are then used for creating different Butterfly Elytra.
     * Bottelable.
 
@@ -355,6 +356,7 @@
 * Bred With: Sugar
 * Other:
     * Comes in three nether variants.
+    * Will produce Butterfly Larvae when bred, which eventually form cocoons.
     * When hatched from cocoons, there is a chance they drop Butterfly Elytra Smithing Template Shards, which can be used to create Butterfly Elytra Smithing Templates, which are then used for creating different Butterfly Elytra.
     * Bottelable.
 
