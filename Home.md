@@ -326,7 +326,6 @@
     * Will fly around and occasionally perch on leaves.
     * Will attach to upright logs and peck them.
     * Successfully hitting a pecking Woodpecker with a projectile has a chance to spawn a Butterfly Larva.
-    * Natural spawning is disabled by default and can be enabled in the config.
 
 </details>
 
