@@ -1,4 +1,4 @@
-# Clutter: Bestiary (Latest Update 01-Oct-2026)
+# Clutter: Bestiary (Latest Update 15-Dec-2026)
 
 **Clutter: Bestiary** is a mod that adds **<u>more than 20 new creatures</u>** to the game. These creatures fall into three categories: real-world animals like Beavers, Capybaras, Emperor Penguins, and Jellyfish; mythical or magical beasts such as Mossblooms and Potion Wasps; and whimsical fantasy critters like Booplets and Echofins.
 
