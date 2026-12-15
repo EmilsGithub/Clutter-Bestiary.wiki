@@ -460,7 +460,23 @@
 
 </details>
 
+Almost every mob will also spawn in modded biomes, like those introduced by: Biomes o Plenty, Regions Unexplored and Terralith.
+
+_Many of these mobs originate form the mod **Clutter** but as of this mod's release, **Clutter** will only receive partial updates as priority has been put on splitting the mod in smaller pieces, like **Clutter: Bestiary**._
+
 ## 🦋 Butterfly Elytra
 Butterfly Elytra function identically to vanilla Elytra in terms of flight mechanics, only the patterns of different colors sets them apart. Players can collect and wear 19 different variants, each with its own unique color scheme and aesthetic.
 <img width="878" height="493" alt="elytra" src="https://github.com/user-attachments/assets/ac188cc0-5552-42e3-a436-561b1c8d4a33" />
 
+## Translations:
+|Language|Added By|Support|
+|--|--|--|
+|English|Included|Always|
+|Russian|Eviort|<= 1.0.1|
+
+
+
+[![Bisect Banner](https://raw.githubusercontent.com/EmilsGithub/Clutter-Mod-Repository/refs/heads/main/Images/Bisect%20Banner.png)](https://bisecthosting.com/Clutter)
+All my mods, including **Clutter: Bestiary** are partnered with **Bisect Hosting** so if you want to start a new server, make sure to give them a try! Use the code **Clutter** to get **25% off your first month!**
+
+_Not tested on Quilt but it might work anyways._
